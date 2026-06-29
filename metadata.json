@@ -1,0 +1,6 @@
+{
+  "name": "Pronosticador de Fútbol IA",
+  "description": "Herramienta de análisis de datos y simulación de partidos de fútbol con inteligencia artificial, incluyendo estadísticas detalladas, gestión de plantillas y simulaciones de torneos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
